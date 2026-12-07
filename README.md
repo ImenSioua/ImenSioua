@@ -9,7 +9,7 @@ Seeking a 6-month final-year project (PFE) starting January 2027 on reliable and
 I build and deploy applications end to end: CI/CD pipelines, Kubernetes with GitOps, monitoring, and LLM agents with human validation.
 
 ## Featured projects
-- **Stokaï** – Multi-site stock management with an LLM agent (Groq) and a full DevOps pipeline (GitHub Actions, SonarCloud, Trivy, Kubernetes, ArgoCD, Prometheus, Grafana)
+- https://github.com/ImenSioua/stokai : **Stokaï** – Multi-site stock management with an LLM agent (Groq) and a full DevOps pipeline (GitHub Actions, SonarCloud, Trivy, Kubernetes, ArgoCD, Prometheus, Grafana)
 - **todo-app** – 13-step CI/CD pipeline with GitOps on Kubernetes and monitoring
 - **house-price-prediction** – Regression model (R² = 0.905) served as a FastAPI API
 - **achat-fournisseur** – Spring Boot + Angular app deployed on Cloud Run and Firebase
