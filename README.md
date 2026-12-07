@@ -37,10 +37,11 @@ Food ordering application built with React, Vite and Node.js/Express. Features a
 
 ## Tech stack
 
+## Tech stack
+
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?logo=helm&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?logo=argo&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![SonarCloud](https://img.shields.io/badge/SonarCloud-F3702A?logo=sonarcloud&logoColor=white)
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?logo=aquasecurity&logoColor=white)
@@ -62,24 +63,16 @@ Food ordering application built with React, Vite and Node.js/Express. Features a
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?logo=microsoftsqlserver&logoColor=white)
+
 ![Express.js](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?logo=mongoose&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
-![Bcrypt](https://img.shields.io/badge/BcryptJS-003A70?logo=letsencrypt&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?logo=reactrouter&logoColor=white)
-![React Leaflet](https://img.shields.io/badge/React_Leaflet-199900?logo=react&logoColor=white)
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?logo=leaflet&logoColor=white)
-![Leaflet GeoSearch](https://img.shields.io/badge/Leaflet_GeoSearch-199900?logo=leaflet&logoColor=white)
-![Nodemailer](https://img.shields.io/badge/Nodemailer-22A7F0?logo=minutemailer&logoColor=white)
 ![Resend](https://img.shields.io/badge/Resend-000000?logo=resend&logoColor=white)
-![React Hot Toast](https://img.shields.io/badge/React_Hot_Toast-FF6B6B?logo=react&logoColor=white)
-![CORS](https://img.shields.io/badge/CORS-4A90E2?logo=googlechrome&logoColor=white)
-![Dotenv](https://img.shields.io/badge/Dotenv-ECD53F?logo=dotenv&logoColor=black)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?logo=eslint&logoColor=white)
 ![npm](https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 
@@ -87,3 +80,4 @@ Food ordering application built with React, Vite and Node.js/Express. Features a
 - **MLOps | Machine Learning Operations** (4-course specialization) — Duke University, Coursera, November 2026
 - **AWS Academy Graduate: Machine Learning Foundations** (20 h) — AWS Academy, 2025
 - **Scrum Fundamentals, Scrum for Operations & DevOps, Kanban Essentials, OKR Fundamentals** — ScrumStudy, 2026
+
