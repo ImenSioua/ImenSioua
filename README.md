@@ -29,6 +29,10 @@ Spring Boot 3 REST API (JPA, DTO, Swagger, PostgreSQL) and Angular frontend, dep
 ### 🧪 [GestionLaboratoire (LaboFlow)](https://github.com/ImenSioua/GestionLaboratoire) — ASP.NET Core
 Role-based medical laboratory app (Admin, Biologist, Technician) with ASP.NET Identity, EF Core and a result status workflow.
 
+### 🍔 [OMNIFOOD-food-app](https://github.com/ImenSioua/OMNIFOOD-food-app) — Full-stack application
+
+Food ordering application built with React, Vite and Node.js/Express. Features a modern frontend and a backend API.
+
 ---
 
 ## Tech stack
