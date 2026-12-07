@@ -12,7 +12,7 @@ I build and deploy applications end to end: CI/CD pipelines, Kubernetes with Git
 - https://github.com/ImenSioua/stokai : **Stokaï** – Multi-site stock management with an LLM agent (Groq) and a full DevOps pipeline (GitHub Actions, SonarCloud, Trivy, Kubernetes, ArgoCD, Prometheus, Grafana)
 - **todo-app** – 13-step CI/CD pipeline with GitOps on Kubernetes and monitoring
 - **house-price-prediction** – Regression model (R² = 0.905) served as a FastAPI API
-- **achat-fournisseur** – Spring Boot + Angular app deployed on Cloud Run and Firebase
+- https://github.com/ImenSioua/achat-fournisseur :  **achat-fournisseur** – Spring Boot + Angular app deployed on Cloud Run and Firebase
 - **GestionLaboratoire (LaboFlow)** – ASP.NET Core MVC role-based lab management
 
 ## Tech stack
