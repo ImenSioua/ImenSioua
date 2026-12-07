@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Imen Sioua
 
-<!--
-**ImenSioua/ImenSioua** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student at IT Business School, Nabeul | DevOps & AI
+Seeking a 6-month final-year project (PFE) starting January 2027 on reliable and observable AI agents in cloud-native environments.
 
-Here are some ideas to get you started:
+[LinkedIn](https://www.linkedin.com/in/imen-sioua) · imensioua@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+I build and deploy applications end to end: CI/CD pipelines, Kubernetes with GitOps, monitoring, and LLM agents with human validation.
+
+## Featured projects
+- **Stokaï** – Multi-site stock management with an LLM agent (Groq) and a full DevOps pipeline (GitHub Actions, SonarCloud, Trivy, Kubernetes, ArgoCD, Prometheus, Grafana)
+- **todo-app** – 13-step CI/CD pipeline with GitOps on Kubernetes and monitoring
+- **house-price-prediction** – Regression model (R² = 0.905) served as a FastAPI API
+- **achat-fournisseur** – Spring Boot + Angular app deployed on Cloud Run and Firebase
+- **GestionLaboratoire (LaboFlow)** – ASP.NET Core MVC role-based lab management
+
+## Tech stack
+Kubernetes · Docker · ArgoCD · GitHub Actions · Prometheus · Grafana · Google Cloud · Spring Boot · Angular · Python · FastAPI
