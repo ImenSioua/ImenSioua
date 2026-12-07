@@ -37,8 +37,6 @@ Food ordering application built with React, Vite and Node.js/Express. Features a
 
 ## Tech stack
 
-## Tech stack
-
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?logo=helm&logoColor=white)
